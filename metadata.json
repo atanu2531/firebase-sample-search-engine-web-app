@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Search",
+  "description": "A next-generation AI search engine powered by Gemini 2.5 Flash, featuring real-time web grounding, source citations, and a distraction-free interface.",
+  "requestFramePermissions": []
+}
